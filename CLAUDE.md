@@ -31,11 +31,13 @@ Cache-busting is automatic: `?v=` is a hash of the CSS and JS. Fonts (Sofia Sans
 
 ## Deployment
 
-The live site is served by **Cloudflare** (static `public/`, unknown paths fall back to `index.html`). `.github/workflows/deploy-pages.yml` is left over from GitHub Pages. `server.js` + `deploy.sh` are not in use.
+The site is the **Cloudflare Pages** project `water` (`water-cse.pages.dev`): repo `noustelos/water`, production branch `main` (every push deploys), root directory `public`, no build command. So run `npm run build` and commit the result before pushing. `.github/workflows/deploy-pages.yml` is left over from GitHub Pages. `server.js` + `deploy.sh` are not in use.
 
-There is no email backend yet: `/api/contact` does not exist in production and the form opens a prefilled `mailto:`. Next step: Cloudflare Email Service (`send_email` binding, free to verified destination addresses) — not Resend, whose free quota is used up.
+**Contact form:** `POST /api/contact` is a separate Worker, `wcs-contact` (`workers/contact/`), on routes for the apex and `www`. It sends with Cloudflare Email Service (free, only to verified destination addresses). It is **not** deployed by a push: `cd workers/contact && npx wrangler deploy`. If it does not answer with JSON, `site.js` falls back to a prefilled `mailto:`.
 
-## Backend (`server.js`)
+**Email:** `info@watercyclesystem.gr` is forwarded by Cloudflare Email Routing. The recipient is temporary, until the client gives his own inbox. To change it: verify the new destination address, edit the routing rule for `info`, and run `npx wrangler secret put TO` in `workers/contact`. Never write the address in this repo, it is public. Leave the Resend records (`send.`, `resend._domainkey`) alone.
+
+## Backend (`server.js`) — not in use, kept for reference
 
 Express static server + one API route. Key behaviors:
 
