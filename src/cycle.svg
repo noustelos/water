@@ -1,0 +1,47 @@
+<svg class="cycle" viewBox="0 0 640 520" role="img" aria-label="{{cycle-alt}}">
+  <defs>
+    <linearGradient id="cw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5fd3e4"/><stop offset="1" stop-color="#1a93b8"/></linearGradient>
+    <linearGradient id="ct" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e6f3f8"/><stop offset="1" stop-color="#a9cfe0"/></linearGradient>
+    <linearGradient id="cl" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="cp"><path d="M44 92H372V348H196L132 268H44Z"/></clipPath>
+  </defs>
+  <!-- basin -->
+  <path fill="#fff" d="M0 64H44V268H132L196 348H372V64H640V88H396V372H184L120 292H20V88H0Z"/>
+  <path fill="#c4e2ec" d="M20 88H44V268H132L196 348H372V372H184L120 292H20Z"/>
+  <g clip-path="url(#cp)">
+    <rect x="44" y="92" width="328" height="256" fill="url(#cw)"/>
+    <path fill="url(#cl)" d="M44 176L300 118V262L44 196Z"/>
+    <path fill="#fff" opacity=".85" d="M44 92q20.500-7 41 0t41 0 41 0 41 0 41 0 41 0 41 0 41 0v5q-20.500-7-41 0t-41 0-41 0-41 0-41 0-41 0-41 0-41 0Z"/>
+  </g>
+  <circle cx="46" cy="186" r="13" fill="#fff"/><circle cx="46" cy="186" r="7" fill="#d5f4fa"/>
+  <!-- ladder -->
+  <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M88 62c0-26 30-26 30 0V206M88 62v8M108 128h20M108 158h20M108 188h20"/>
+  <!-- pipes: skimmer and drain to pump, return back -->
+  <g fill="none" stroke-linejoin="round">
+    <path stroke="#063a68" stroke-width="20" d="M392 112H440V432H470M284 360V432H440M610 330V480H8V232H34"/>
+    <path stroke="#8fe3ee" stroke-width="12" d="M392 112H440V432H470M284 360V432H440"/>
+    <path stroke="#fff" stroke-width="12" d="M612 330V480H8V232H34"/>
+  </g>
+  <!-- skimmer, drain, return -->
+  <path fill="#063a68" d="M366 84H404V128H366Z"/><path fill="#8fe3ee" d="M372 92h26v30h-26z"/><path fill="#063a68" d="M372 92h5v18h-5z"/>
+  <path fill="#063a68" d="M262 342h44v22h-44z"/><path stroke="#8fe3ee" stroke-width="3" d="M270 346v12M278 346v12M286 346v12M294 346v12"/>
+  <path fill="#063a68" d="M30 220h18v24H30z"/>
+  <!-- pump -->
+  <path fill="#063a68" d="M456 456h110v10H456z"/>
+  <path fill="url(#ct)" d="M462 404h40v52h-40z"/><path fill="#fff" d="M456 396h52v10h-52z"/>
+  <circle cx="518" cy="430" r="25" fill="#0a5f8f"/><circle cx="518" cy="430" r="11" fill="#8fe3ee"/>
+  <path fill="#0a5f8f" d="M536 412h30v36h-30z"/><path stroke="#8fe3ee" stroke-width="2.500" d="M544 414v32M551 414v32M558 414v32"/>
+  <!-- riser to filter -->
+  <path fill="none" stroke="#063a68" stroke-width="20" d="M518 408V360"/><path fill="none" stroke="#8fe3ee" stroke-width="12" d="M518 408V356"/>
+  <!-- filter tank -->
+  <path fill="url(#ct)" d="M470 210q0-52 54-52t54 52V330q0 34-54 34t-54-34Z"/>
+  <path fill="#0a5f8f" opacity=".16" d="M470 256h108v74q0 34-54 34t-54-34Z"/>
+  <path fill="#7fb4cb" d="M466 238h116v8H466z"/>
+  <!-- valve with hand wheel, echo of the logo -->
+  <path fill="#063a68" d="M506 134h36v28h-36z"/><path fill="#063a68" d="M520 110h8v26h-8z"/><path fill="#d6246e" d="M496 100h56a6 6 0 0 1 0 12h-56a6 6 0 0 1 0-12z"/>
+  <path fill="none" stroke="#063a68" stroke-width="20" stroke-linejoin="round" d="M542 148H612V336"/><path fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" d="M540 148H612V340"/>
+  <!-- dosing -->
+  <path fill="#063a68" d="M592 262h40v54h-40z"/><path fill="#8fe3ee" d="M598 268h28v18h-28z"/><circle cx="604" cy="302" r="4.500" fill="#fff"/><circle cx="620" cy="302" r="4.500" fill="#d6246e"/>
+  <!-- direction of flow -->
+  <g fill="#063a68"><path d="M434 220h12l-6 10zM434 330h12l-6 10zM350 426v12l10-6zM512 392h12l-6-10zM606 210h12l-6 10zM606 400h12l-6 10zM420 474v12l-10-6zM220 474v12l-10-6zM2 380h12l-6-10z"/></g>
+</svg>

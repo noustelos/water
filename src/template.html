@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://watercyclesystem.gr{{path}}">
+<link rel="alternate" hreflang="en" href="https://watercyclesystem.gr/">
+<link rel="alternate" hreflang="el" href="https://watercyclesystem.gr/el/">
+<link rel="alternate" hreflang="x-default" href="https://watercyclesystem.gr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Water Cycle System">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="https://watercyclesystem.gr{{path}}">
+<meta property="og:image" content="https://watercyclesystem.gr/images/og.jpg">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:locale:alternate" content="{{alt-locale}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="{{root}}images/icon.svg">
+<link rel="apple-touch-icon" href="{{root}}images/icon-180.png">
+<link rel="manifest" href="{{root}}site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{root}}fonts/sofia-sans-extra-condensed-{{script}}.woff2">
+<link rel="stylesheet" href="{{root}}css/site.css?v={{v}}">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Water Cycle System","url":"https://watercyclesystem.gr/","image":"https://watercyclesystem.gr/images/og.jpg","logo":"https://watercyclesystem.gr/images/logo.svg","email":"info@watercyclesystem.gr","telephone":["+306942072531","+302286034132"],"address":{"@type":"PostalAddress","addressLocality":"Santorini","addressRegion":"Cyclades","addressCountry":"GR"},"areaServed":["Santorini","Cyclades"],"priceRange":"$$","description":"{{description}}"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="top">
+  <a class="logo" href="#hero"><img src="{{root}}images/logo.svg" width="1480" height="498" alt="Water Cycle System"></a>
+  <nav id="menu" aria-label="{{nav-label}}">
+    <a href="#services">{{nav-services}}</a>
+    <a href="#about">{{nav-about}}</a>
+    <a href="#gallery">{{nav-standards}}</a>
+    <a href="#faq">{{nav-faq}}</a>
+    <a href="#contact">{{nav-contact}}</a>
+  </nav>
+  <a class="lang" href="{{other}}" hreflang="{{other-lang}}" lang="{{other-lang}}">{{other-label}}</a>
+  <a class="btn" href="#contact">{{nav-cta}}</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">{{menu}}</button>
+</header>
+
+<main id="main">
+  <div class="sea" aria-hidden="true"></div>
+  <canvas id="water" aria-hidden="true"></canvas>
+
+  <aside class="wall">
+    <nav aria-label="{{depth-label}}">
+      <a href="#services"><b>0.90<i>m</i></b><span>{{nav-services}}</span></a>
+      <a href="#about"><b>1.40<i>m</i></b><span>{{nav-about}}</span></a>
+      <a href="#gallery"><b>1.80<i>m</i></b><span>{{nav-standards}}</span></a>
+      <a href="#faq"><b>2.20<i>m</i></b><span>{{nav-faq}}</span></a>
+      <a href="#contact"><b>3.00<i>m</i></b><span>{{nav-contact}}</span></a>
+    </nav>
+  </aside>
+
+  <section id="hero" aria-labelledby="h-hero">
+    <picture class="photo">
+      <source media="(max-width:700px)" srcset="{{root}}images/pool-900.webp">
+      <img src="{{root}}images/pool-1440.webp" srcset="{{root}}images/pool-1440.webp 1440w, {{root}}images/pool-2560.webp 2560w" sizes="100vw" width="1440" height="929" alt="{{photo-alt}}" fetchpriority="high">
+    </picture>
+    <div class="in">
+      <div class="title">
+        <h1 id="h-hero"><b>{{hero-h1-1}}</b> <span>{{hero-h1-2}}</span></h1>
+        <p class="wet" aria-hidden="true"><b>{{hero-h1-1}}</b> <span>{{hero-h1-2}}</span></p>
+      </div>
+      <div class="lead">
+        <p>{{hero-p}}</p>
+        <div class="acts"><a class="btn" href="#contact">{{hero-btn-1}}</a><a class="btn line" href="#services">{{hero-btn-2}}</a></div>
+      </div>
+      <div class="ring">
+        <a class="tel" href="tel:+306942072531">{{cnt-btn-phone}}</a>
+        <ul>
+          <li><b>24/7</b> {{badge-1}}</li>
+          <li><b>Fluidra</b> {{badge-2}}</li>
+          <li><b>Expert</b> {{badge-3}}</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="h-srv"><div class="in">
+    <p class="mark"><b>0.90<i>m</i></b>{{srv-subtitle}}</p>
+    <div class="split">
+      <h2 id="h-srv">{{srv-title}}</h2>
+      <p>{{srv-desc}}</p>
+    </div>
+    <ul class="rows">
+      <li><h3>{{srv-card1-title}}</h3><p>{{srv-card1-desc}}</p><a href="#contact" data-service="Design & Construction">{{srv-inquire}}</a></li>
+      <li><h3>{{srv-card2-title}}</h3><p>{{srv-card2-desc}}</p><a href="#contact" data-service="Seasonal & Year-Round Maintenance">{{srv-inquire}}</a></li>
+      <li><h3>{{srv-card3-title}}</h3><p>{{srv-card3-desc}}</p><a href="#contact" data-service="Water Analysis & Chemicals">{{srv-inquire}}</a></li>
+      <li><h3>{{srv-card4-title}}</h3><p>{{srv-card4-desc}}</p><a href="#contact" data-service="Equipment Support">{{srv-inquire}}</a></li>
+    </ul>
+  </div></section>
+
+  <section id="about" aria-labelledby="h-abt"><div class="in">
+    <p class="mark"><b>1.40<i>m</i></b>{{abt-subtitle}}</p>
+    <div class="about">
+      <div>
+        <h2 id="h-abt">{{abt-title}}</h2>
+        <p>{{abt-p1}}</p>
+        <p>{{abt-p2}}</p>
+      </div>
+      {{cycle}}
+      <dl>
+        <div><dt>{{abt-feat1-title}}</dt><dd>{{abt-feat1-desc}}</dd></div>
+        <div><dt>{{abt-feat2-title}}</dt><dd>{{abt-feat2-desc}}</dd></div>
+      </dl>
+    </div>
+  </div></section>
+
+  <section id="gallery" aria-labelledby="h-part"><div class="in">
+    <p class="mark"><b>1.80<i>m</i></b>{{part-subtitle}}</p>
+    <div class="lit">
+      <div>
+        <h2 id="h-part">{{part-title}}</h2>
+        <p>{{part-copy}}</p>
+        <p class="plate"><b>{{hero-badge}}</b><span>{{overlay-1}}<br>{{overlay-2}}</span></p>
+      </div>
+      {{lamp}}
+    </div>
+    <ul class="three"><li>{{part-feat1}}</li><li>{{part-feat2}}</li><li>{{part-feat3}}</li></ul>
+  </div></section>
+
+  <section id="faq" aria-labelledby="h-faq"><div class="in faq">
+    <div>
+      <p class="mark"><b>2.20<i>m</i></b>{{faq-subtitle}}</p>
+      <h2 id="h-faq">{{faq-title}}</h2>
+    </div>
+    <div>
+      <details open><summary>{{faq-q1}}</summary><p>{{faq-a1}}</p></details>
+      <details><summary>{{faq-q2}}</summary><p>{{faq-a2}}</p></details>
+      <details><summary>{{faq-q3}}</summary><p>{{faq-a3}}</p></details>
+      <details><summary>{{faq-q4}}</summary><p>{{faq-a4}}</p></details>
+      <details><summary>{{faq-q5}}</summary><p>{{faq-a5}}</p></details>
+      <details><summary>{{faq-q6}}</summary><p>{{faq-a6}}</p></details>
+    </div>
+  </div></section>
+
+  <section id="contact" aria-labelledby="h-cnt"><div class="in contact">
+    <div>
+      <p class="mark"><b>3.00<i>m</i></b>{{cnt-subtitle}}</p>
+      <h2 id="h-cnt">{{cnt-title}}</h2>
+      <p>{{cnt-desc}}</p>
+      <a class="tel" href="tel:+306942072531">{{cnt-btn-phone}}</a>
+      <a class="tel small" href="tel:+302286034132">{{landline}}</a>
+      <a class="mail" href="mailto:info@watercyclesystem.gr">{{cnt-btn-email}}</a>
+    </div>
+    <form id="contact-form">
+      <div class="hp" aria-hidden="true"><label for="contact-website">Website</label><input id="contact-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <p><label for="contact-name">{{cnt-lbl-name}}</label><input id="contact-name" name="name" required minlength="2" maxlength="80" autocomplete="name" placeholder="{{ph-name}}"></p>
+      <p><label for="contact-email">{{cnt-lbl-email}}</label><input id="contact-email" type="email" name="email" required maxlength="120" autocomplete="email" placeholder="{{ph-email}}"></p>
+      <p><label for="contact-phone">{{cnt-lbl-phone}}</label><input id="contact-phone" type="tel" name="phone" maxlength="40" autocomplete="tel" placeholder="{{ph-phone}}"></p>
+      <p><label for="contact-service">{{cnt-lbl-service}}</label><select id="contact-service" name="service">
+        <option value="Design & Construction">{{opt-1}}</option>
+        <option value="Seasonal & Year-Round Maintenance">{{opt-2}}</option>
+        <option value="Water Analysis & Chemicals">{{opt-3}}</option>
+        <option value="Equipment Support">{{opt-4}}</option>
+        <option value="General Inquiry">{{opt-5}}</option>
+      </select></p>
+      <p class="wide"><label for="contact-message">{{cnt-lbl-message}}</label><textarea id="contact-message" name="message" rows="5" required minlength="10" maxlength="2000" placeholder="{{ph-message}}"></textarea></p>
+      <button class="btn wide" type="submit">{{cnt-submit}}</button>
+      <p class="wide status" id="form-status" role="status"></p>
+    </form>
+  </div></section>
+</main>
+
+<footer>
+  <div class="tiles" aria-hidden="true"></div>
+  <div class="in">
+    <img src="{{root}}images/logo-white.svg" width="1480" height="498" alt="Water Cycle System">
+    <p>{{brand-loc}}, {{brand-region}}<br>{{brand-sub}}</p>
+    <p><a href="tel:+306942072531">{{cnt-btn-phone}}</a><br><a href="tel:+302286034132">{{landline}}</a><br><a href="mailto:info@watercyclesystem.gr">{{cnt-btn-email}}</a></p>
+    <p><button type="button" data-open="privacy">{{ft-privacy-link}}</button><br><button type="button" data-open="cookies">{{ft-cookie-prefs}}</button></p>
+    <p class="fine"><span>© <span id="year">2026</span> {{ft-copyright}}</span> <a href="https://noustelos.gr" target="_blank" rel="noopener">Website by Noustelos Studio /&gt; Santorini</a></p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn" href="tel:+306942072531">{{call}}</a>
+  <a href="#contact">{{message}}</a>
+  <button type="button" data-open="chat">{{chat}}</button>
+</div>
+<button class="chat-open" type="button" data-open="chat">{{chat}}</button>
+
+<div id="cookies" role="region" aria-label="Cookies" hidden>
+  <p>{{cookie-text}} <button type="button" data-open="privacy">{{cookie-learn}}</button></p>
+  <div><button type="button" data-consent="necessary">{{cookie-necessary}}</button><button type="button" data-consent="accepted">{{cookie-accept}}</button></div>
+</div>
+
+<div id="chat" role="dialog" aria-labelledby="chat-title" hidden>
+  <div class="chat-head"><b id="chat-title">{{chat-title}}</b><button type="button" id="chat-close">{{close}}</button></div>
+  <p>{{chat-disclaimer}}</p>
+  <div id="chat-body" data-loading="{{chat-loading}}" data-error="{{chat-error}}" aria-live="polite">{{chat-ready}}</div>
+</div>
+
+<dialog id="privacy" aria-labelledby="pp-title">
+  <h2 id="pp-title">{{pp-title}}</h2>
+  <p>{{pp-updated}}</p>
+  <h3>{{pp-s1-h}}</h3><p>{{pp-s1-p}}</p>
+  <h3>{{pp-s2-h}}</h3><p>{{pp-s2-p1}}</p><ul>{{pp-s2-ul}}</ul><p>{{pp-s2-p2}}</p>
+  <h3>{{pp-s3-h}}</h3><p>{{pp-s3-p1}}</p><ul>{{pp-s3-ul}}</ul><p>{{pp-s3-p2}}</p>
+  <h3>{{pp-s4-h}}</h3><p>{{pp-s4-p}}</p>
+  <h3>{{pp-s5-h}}</h3><p>{{pp-s5-p1}}</p><ul>{{pp-s5-ul}}</ul><p>{{pp-s5-p2}}</p>
+  <h3>{{pp-s6-h}}</h3><p>{{pp-s6-p1}}</p><ul>{{pp-s6-ul}}</ul><p>{{pp-s6-p2}}</p>
+  <h3>{{pp-s7-h}}</h3><p>{{pp-s7-p}}</p>
+  <h3>{{pp-s8-h}}</h3><p>{{pp-s8-p}}</p>
+  <p>{{pp-authority}}</p>
+  <form method="dialog"><button class="btn">{{pp-close}}</button></form>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="refract" x="-3%" y="-5%" width="106%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".0022 .016" numOctaves="1" seed="4"/><feGaussianBlur stdDeviation="3"/><feDisplacementMap in="SourceGraphic" scale="15" xChannelSelector="R" yChannelSelector="A" result="d"/><feGaussianBlur in="d" stdDeviation=".9"/><feComponentTransfer><feFuncA type="linear" slope="2.600" intercept="-.8"/></feComponentTransfer></filter></svg>
+<script>window.WCS={sending:"{{sending}}",mailOpened:"{{mail-opened}}",sent:"{{sent}}",failed:"{{failed}}",submit:"{{cnt-submit}}"}</script>
+<script src="{{root}}js/site.js?v={{v}}"></script>
+</body>
+</html>

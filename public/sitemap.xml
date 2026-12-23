@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://watercyclesystem.gr/</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watercyclesystem.gr/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://watercyclesystem.gr/el/"/>
+  </url>
+  <url>
+    <loc>https://watercyclesystem.gr/el/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://watercyclesystem.gr/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://watercyclesystem.gr/el/"/>
   </url>
 </urlset>

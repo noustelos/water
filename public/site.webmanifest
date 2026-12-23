@@ -1,17 +1,12 @@
 {
   "name": "Water Cycle System",
   "short_name": "WCS",
-  "description": "Professional pool and spa care in Santorini and the Cyclades.",
   "start_url": "/",
-  "display": "standalone",
+  "display": "browser",
   "background_color": "#ffffff",
-  "theme_color": "#06b6d4",
+  "theme_color": "#ffffff",
   "icons": [
-    {
-      "src": "/images/logo_opt.png",
-      "sizes": "400x400",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "/images/icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/images/icon-512.png", "type": "image/png", "sizes": "512x512" }
   ]
 }

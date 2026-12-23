@@ -1,0 +1,7 @@
+<svg class="lamp" viewBox="0 0 320 320" aria-hidden="true">
+  <defs><radialGradient id="lg"><stop stop-color="#fff"/><stop offset=".55" stop-color="#dff9fc"/><stop offset="1" stop-color="#7fdcea"/></radialGradient><linearGradient id="lr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9fc4d6"/></linearGradient></defs>
+  <circle cx="166" cy="170" r="140" fill="#04203f" opacity=".25"/>
+  <circle cx="160" cy="160" r="140" fill="url(#lr)"/><circle cx="160" cy="160" r="112" fill="#5b9ab6"/><circle cx="160" cy="160" r="106" fill="url(#lg)"/>
+  <g stroke="#8fd6e4" stroke-width="2" opacity=".7"><path d="M160 54v212M133 58v204M187 58v204M106 68v184M214 68v184M80 91v138M240 91v138"/></g>
+  <g fill="#4f7f97"><circle cx="160" cy="34" r="7"/><circle cx="269" cy="97" r="7"/><circle cx="269" cy="223" r="7"/><circle cx="160" cy="286" r="7"/><circle cx="51" cy="223" r="7"/><circle cx="51" cy="97" r="7"/></g>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "en": {
+    "lang": "en", "locale": "en_US", "alt-locale": "el_GR", "path": "/", "other-path": "/el/", "other-lang": "el", "other-label": "Ελληνικά",
+    "title": "Water Cycle System | Pool & Spa Care in Santorini",
+    "description": "Professional pool and spa services in Santorini and the Cyclades: construction, maintenance, water analysis, chemicals and equipment support for villas and hotels.",
+    "skip": "Skip to main content", "menu": "Menu", "nav-label": "Main navigation", "depth-label": "Page sections by depth",
+    "call": "Call", "message": "Message", "chat": "AI Chat", "close": "Close",
+    "landline": "+30 22860 34132",
+    "photo-alt": "Infinity pool of a Santorini villa above the caldera",
+    "cycle-alt": "Cross-section of a pool: water leaves through the skimmer and floor drain, passes the pump, filter and dosing unit, and returns clean",
+    "ph-name": "e.g. Giannis Papadopoulos", "ph-email": "e.g. name@domain.com", "ph-phone": "e.g. +30 69...",
+    "ph-message": "Briefly describe your pool location, volume, or specific maintenance needs...",
+    "sending": "Sending...", "mail-opened": "Your email app opened with the message prefilled.", "sent": "Thank you. Your message has been sent successfully.", "failed": "Failed to dispatch email."
+  },
+  "el": {
+    "lang": "el", "locale": "el_GR", "alt-locale": "en_US", "path": "/el/", "other-path": "/", "other-lang": "en", "other-label": "English",
+    "title": "Water Cycle System | Φροντίδα Πισίνας & Spa στη Σαντορίνη",
+    "description": "Κατασκευή, συντήρηση, ανάλυση νερού και επαγγελματική υποστήριξη εξοπλισμού για πισίνες, jacuzzi, χαμάμ και σάουνες. Τοπική εξυπηρέτηση στη Σαντορίνη.",
+    "skip": "Μετάβαση στο περιεχόμενο", "menu": "Μενού", "nav-label": "Κύρια πλοήγηση", "depth-label": "Ενότητες της σελίδας ανά βάθος",
+    "call": "Κλήση", "message": "Μήνυμα", "chat": "AI Chat", "close": "Κλείσιμο",
+    "landline": "+30 22860 34132",
+    "photo-alt": "Πισίνα υπερχείλισης σε βίλα της Σαντορίνης πάνω από την καλντέρα",
+    "cycle-alt": "Τομή πισίνας: το νερό φεύγει από το skimmer και το φρεάτιο πυθμένα, περνά από αντλία, φίλτρο και δοσομέτρηση και επιστρέφει καθαρό",
+    "ph-name": "π.χ. Γιάννης Παπαδόπουλος", "ph-email": "π.χ. name@domain.com", "ph-phone": "π.χ. +30 69...",
+    "ph-message": "Περιγράψτε σύντομα την τοποθεσία, τον όγκο της πισίνας ή τις ανάγκες συντήρησης...",
+    "sending": "Αποστολή...", "mail-opened": "Άνοιξε το email app σας με προσυμπληρωμένο μήνυμα.", "sent": "Ευχαριστούμε. Το μήνυμά σας στάλθηκε με επιτυχία.", "failed": "Αποτυχία αποστολής email."
+  }
+}
