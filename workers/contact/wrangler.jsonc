@@ -1,0 +1,19 @@
+{
+  // Separate Worker for the contact form. Keep this file HERE, never in the repo root:
+  // a wrangler config in the root would change how the site itself is deployed.
+  // Deploy: cd workers/contact && npx wrangler deploy
+  // Needs first: Email Routing on watercyclesystem.gr and TO as a verified destination address.
+  "name": "wcs-contact",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "watercyclesystem.gr/api/contact", "zone_name": "watercyclesystem.gr" }],
+  "observability": { "enabled": true },
+  "vars": {
+    "FROM": "website@watercyclesystem.gr",
+    // Temporary, until the client gives his own inbox. Change it in both places below.
+    "TO": "info@noustelos.gr"
+  },
+  "send_email": [{ "name": "EMAIL", "allowed_destination_addresses": ["info@noustelos.gr"], "allowed_sender_addresses": ["website@watercyclesystem.gr"] }],
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "7401", "simple": { "limit": 3, "period": 60 } }]
+}
