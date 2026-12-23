@@ -7,7 +7,6 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } }
   };
   const HF_SPACE_URL = 'https://nik-greek-water.hf.space';
-  const GRADIO_JS = 'https://gradio.s3-us-west-2.amazonaws.com/6.14.0/gradio.js';
   const COOKIE_KEY = 'cookie-consent';
   const T = window.WCS;
 
@@ -35,19 +34,16 @@
   const cookies = $('#cookies'), chat = $('#chat'), body = $('#chat-body');
   let opener = null, chatAsked = false;
   const closeChat = () => { chat.hidden = true; opener?.focus(); };
+  // An iframe, not <gradio-app>: the Space refuses cross-origin credentialed requests (CORS).
   function loadChat() {
     if (chatAsked) return;
     chatAsked = true;
-    body.textContent = body.dataset.loading;
-    const s = document.createElement('script');
-    s.type = 'module'; s.src = GRADIO_JS;
-    s.onload = () => {
-      const app = document.createElement('gradio-app');
-      app.setAttribute('src', HF_SPACE_URL); app.setAttribute('theme_mode', 'light'); app.setAttribute('eager', 'true');
-      body.replaceChildren(app);
-    };
-    s.onerror = () => { body.textContent = body.dataset.error; chatAsked = false; };
-    document.body.append(s);
+    const f = document.createElement('iframe');
+    f.src = HF_SPACE_URL + '/?__theme=light';
+    f.title = $('#chat-title').textContent;
+    f.allow = 'clipboard-write';
+    f.onload = () => body.classList.add('ready');
+    body.replaceChildren(body.dataset.loading, f);
   }
   const open = {
     privacy: () => $('#privacy').showModal(),

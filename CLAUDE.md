@@ -49,7 +49,7 @@ Env vars (`.env`, see `.env.example`): `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `P
 
 ## Frontend (`public/js/site.js`)
 
-Menu, service preselect, depth-marker highlight, privacy `<dialog>`, cookie notice, chat, contact form, and the WebGL waterline. The chat (`https://nik-greek-water.hf.space`) loads **only when the visitor opens it**; do not preload or warm it up.
+Menu, service preselect, depth-marker highlight, privacy `<dialog>`, cookie notice, chat, contact form, and the WebGL waterline. The chat (`https://nik-greek-water.hf.space`) is an iframe that loads **only when the visitor opens it** (`<gradio-app>` fails on CORS); do not preload or warm it up.
 
 ## Static discovery files
 
