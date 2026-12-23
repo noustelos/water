@@ -48,7 +48,7 @@ h3{font-size:clamp(30px,2.6vw,38px)}
 
 /* Water */
 main{position:relative;isolation:isolate}
-.sea{position:absolute;z-index:-2;inset:calc(var(--p) + 6px) 0 0;background:linear-gradient(#1a9aba 0,#0a749f 170px,#086295 22%,#074c80 48%,#063a68 70%,#042748 100%)}
+.sea{position:absolute;z-index:-2;inset:var(--p) 0 0;box-shadow:0 -3px 0 #ffffffe0;background:linear-gradient(#1a9aba 0,#0a749f 170px,#086295 22%,#074c80 48%,#063a68 70%,#042748 100%)}
 #water{position:absolute;z-index:-1;top:calc(var(--p) - 14px);left:0;width:100%;height:640px;pointer-events:none}
 .wall{position:absolute;top:var(--p);bottom:0;left:0;width:var(--wall);background:url(../images/mosaic.svg) 0 0/280px 140px repeat-x,linear-gradient(90deg,transparent 80%,#04203f33),repeating-linear-gradient(var(--grout) 0 2px,transparent 2px 56px),repeating-linear-gradient(90deg,var(--grout) 0 2px,transparent 2px 56px),#fff}
 .wall nav{position:sticky;top:calc(var(--top) + 28px);margin-top:640px;display:grid;gap:10px;padding:0 12px 60px}
@@ -66,7 +66,10 @@ main section:not(#hero){padding-block:clamp(60px,7.4vw,108px)}
 .mark b{display:none;background:#fff;color:var(--navy);padding:8px 10px 6px;border-radius:2px;font-size:30px}
 
 /* Hero */
-.photo{display:block;position:relative;z-index:-2;height:calc(var(--p) + 10px);margin-bottom:-10px}
+.photo{display:block;position:relative;z-index:-2;height:var(--p)}
+/* room for the moving waterline, only when WebGL draws it */
+.gl .photo{height:calc(var(--p) + 10px);margin-bottom:-10px}
+.gl .sea{top:calc(var(--p) + 6px);box-shadow:none}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 66%}
 #hero .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(24px,3vw,44px) clamp(32px,5vw,80px)}
 .title{grid-column:1/-1;position:relative;font:800 var(--h1)/.86 var(--cond);letter-spacing:-.012em;margin-top:-.47em}
