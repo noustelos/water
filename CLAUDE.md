@@ -33,7 +33,7 @@ Cache-busting is automatic: `?v=` is a hash of the CSS and JS. Fonts (Sofia Sans
 
 The live site is served by **Cloudflare** (static `public/`, unknown paths fall back to `index.html`). `.github/workflows/deploy-pages.yml` is left over from GitHub Pages. `server.js` + `deploy.sh` are not in use.
 
-There is no email backend yet: `/api/contact` does not exist in production and the form opens a prefilled `mailto:`. Next step: a Cloudflare Function with Resend.
+There is no email backend yet: `/api/contact` does not exist in production and the form opens a prefilled `mailto:`. Next step: Cloudflare Email Service (`send_email` binding, free to verified destination addresses) — not Resend, whose free quota is used up.
 
 ## Backend (`server.js`)
 
