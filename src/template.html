@@ -72,7 +72,8 @@
       </div>
       <div class="lead">
         <p>{{hero-p}}</p>
-        <div class="acts"><a class="btn" href="#contact">{{hero-btn-1}}</a><a class="btn line" href="#services">{{hero-btn-2}}</a></div>
+        <div class="acts"><a class="btn" href="#contact">{{hero-btn-1}}</a><a class="btn line" href="#services">{{hero-btn-2}}</a>
+          <button class="watch" type="button" data-open="reel"><img src="{{root}}video/thumb-{{lang}}.webp" width="144" height="192" alt=""><span>{{watch}}</span></button></div>
       </div>
       <div class="ring">
         <a class="tel" href="tel:+306942072531">{{cnt-btn-phone}}</a>
@@ -199,6 +200,11 @@
   <p>{{chat-disclaimer}}</p>
   <div id="chat-body" data-loading="{{chat-loading}}" aria-live="polite">{{chat-ready}}</div>
 </div>
+
+<dialog id="reel" aria-label="{{reel-label}}">
+  <video data-src="{{root}}video/reel-{{lang}}.mp4" data-poster="{{root}}video/reel-{{lang}}.webp" width="720" height="1280" preload="none" controls playsinline></video>
+  <div class="reel-bar"><a class="btn" href="tel:+306942072531">{{call}}</a><form method="dialog"><button type="submit">{{close}}</button></form></div>
+</dialog>
 
 <dialog id="privacy" aria-labelledby="pp-title">
   <h2 id="pp-title">{{pp-title}}</h2>

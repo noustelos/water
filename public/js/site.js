@@ -45,8 +45,23 @@
     f.onload = () => body.classList.add('ready');
     body.replaceChildren(body.dataset.loading, f);
   }
+  // Reel: nothing is downloaded until the visitor asks for it
+  const reel = $('#reel'), film = $('video', reel);
+  function openReel() {
+    if (!film.src) { film.poster = film.dataset.poster; film.src = film.dataset.src; }
+    reel.classList.remove('done');
+    film.currentTime = 0;
+    reel.showModal();
+    film.play().catch(() => { /* the controls are there */ });
+  }
+  film.addEventListener('ended', () => reel.classList.add('done'));
+  film.addEventListener('play', () => reel.classList.remove('done'));
+  reel.addEventListener('close', () => film.pause());
+  reel.addEventListener('click', (e) => { if (e.target === reel) reel.close(); });
+
   const open = {
     privacy: () => $('#privacy').showModal(),
+    reel: openReel,
     cookies: () => { cookies.hidden = false; $('[data-consent]').focus(); },
     chat: () => { chat.hidden = false; loadChat(); $('#chat-close').focus(); }
   };

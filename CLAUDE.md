@@ -53,6 +53,10 @@ Env vars (`.env`, see `.env.example`): `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `P
 
 Menu, service preselect, depth-marker highlight, privacy `<dialog>`, cookie notice, chat, contact form, and the WebGL waterline. The chat (`https://nik-greek-water.hf.space`) is an iframe that loads **only when the visitor opens it** (`<gradio-app>` fails on CORS); do not preload or warm it up.
 
+## Reel (`public/video/`)
+
+A 24-second vertical film per language (`reel-en.mp4`, `reel-el.mp4`, about 3.6 MB each), opened from the hero button in `<dialog id="reel">`. The video and its poster load **only on click**; do not autoplay or preload it. The call button appears when the film ends. Keep files well under Cloudflare Pages' 25 MiB limit.
+
 ## Static discovery files
 
 Served at the site root from `public/` (by both deploy targets), so no cache-busting/minify applies: `robots.txt`, `sitemap.xml`, `site.webmanifest`, and `llms.txt` (an [llmstxt.org](https://llmstxt.org) business summary for LLM crawlers; `robots.txt` points to it). Keep these in sync with the live content (URL, services, contact) when it changes.
